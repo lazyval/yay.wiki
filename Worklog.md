@@ -1,0 +1,3 @@
+### 19 March
+
+Ok, so it's not a secret that Hadoop uses Thrift and it's RPC system for it's internals, what is secret though is how to use it: there is a shortage of good documentation on the matter, it's basically guys from [Spotify that worked on their python client back in 2012](https://snakebite.readthedocs.io/en/latest/hadoop_rpc.html) and [Hadoop wiki instance which was last updated in 2013](https://wiki.apache.org/hadoop/HadoopRpc). 
